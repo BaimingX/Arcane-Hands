@@ -1,0 +1,7 @@
+{
+  "name": "Arcane Hand Gestures",
+  "description": "A magical particle system controlled by hand gestures using MediaPipe and Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
